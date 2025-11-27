@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>System Monitoring Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1 class="title">System Monitoring Dashboard</h1>
+
+  <div class="grid">
+
+    <div class="card">
+      <h2>CPU Usage</h2>
+      <canvas id="cpuChart"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>Memory Usage</h2>
+      <canvas id="ramChart"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>Ping Status</h2>
+      <p id="pingValue" class="ping">0 ms</p>
+    </div>
+
+    <div class="card">
+      <h2>Network IO</h2>
+      <canvas id="networkChart"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>Disk Usage</h2>
+      <div class="disk-bar">
+        <div id="diskFill"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
